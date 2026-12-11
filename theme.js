@@ -1,1 +1,0 @@
-try{if(localStorage.getItem("veil-theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}
